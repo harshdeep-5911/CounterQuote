@@ -1,13 +1,8 @@
-bin/
-obj/
 node_modules/
 dist/
-TestResults/
 data/*
 !data/.gitkeep
 .env
-.vs/
 .idea/
-*.user
 *.zip
 .claude/

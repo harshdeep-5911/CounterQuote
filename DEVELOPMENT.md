@@ -1,7 +1,7 @@
 # Working in this project
 
 A Node.js + Express API with a SQLite database, and a React + TypeScript frontend. The pricing logic lives in
-`shared/` and is used by both. The task is in `README.md`.
+`shared/` and is used by both.
 
 ## Where things are
 
